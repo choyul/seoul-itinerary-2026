@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>서울 선진지 견학 1박 2일 콘셉트 비교안</title>
+<style>
+:root{
+  --bg:#f5f7fb; --ink:#111827; --muted:#667085; --line:#e5e7eb; --card:#fff;
+  --night:#101828; --blue:#2563eb; --purple:#7c3aed; --orange:#f97316;
+  --green:#059669; --red:#dc2626; --sky:#eef4ff; --lav:#f3e8ff; --amber:#fff7ed;
+}
+*{box-sizing:border-box}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans KR","Apple SD Gothic Neo",Arial,sans-serif;
+  line-height:1.58;
+}
+.wrap{max-width:1180px; margin:0 auto; padding:30px 22px 64px}
+.hero{
+  border-radius:30px; padding:34px;
+  background:radial-gradient(circle at top right,rgba(124,58,237,.55),transparent 32%),
+             linear-gradient(135deg,#0f172a 0%,#1e3a8a 52%,#111827 100%);
+  color:#fff; box-shadow:0 18px 44px rgba(15,23,42,.28); overflow:hidden; position:relative;
+}
+.hero:after{content:"🌃"; position:absolute; right:28px; top:18px; font-size:100px; opacity:.13; transform:rotate(-8deg)}
+.kicker{font-weight:800; opacity:.82; letter-spacing:.03em}
+h1{font-size:34px; line-height:1.23; margin:8px 0 12px}
+.hero p{font-size:17px; max-width:900px; margin:0; opacity:.94}
+.chips{display:flex; flex-wrap:wrap; gap:10px; margin-top:22px}
+.chip{background:rgba(255,255,255,.15); border:1px solid rgba(255,255,255,.22); border-radius:999px; padding:8px 12px; font-size:14px; font-weight:800}
+.section{margin-top:24px}
+.grid{display:grid; gap:18px}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.card{
+  background:var(--card); border:1px solid var(--line); border-radius:24px; padding:22px;
+  box-shadow:0 9px 24px rgba(16,24,40,.06);
+}
+.card h2,.card h3{margin:0 0 12px}
+.badge{
+  display:inline-flex; align-items:center; gap:7px; padding:6px 11px; border-radius:999px;
+  font-size:13px; font-weight:900; background:var(--sky); color:#1e40af;
+}
+.badge.purple{background:var(--lav); color:#6d28d9}
+.badge.green{background:#ecfdf5; color:#047857}
+.badge.orange{background:var(--amber); color:#9a3412}
+.badge.dark{background:#111827; color:#fff}
+.title-row{display:flex; justify-content:space-between; align-items:flex-start; gap:12px; flex-wrap:wrap}
+.big-title{font-size:24px}
+.concept{
+  display:flex; gap:12px; align-items:flex-start; padding:15px; border-radius:18px;
+  background:#f8fafc; border:1px solid var(--line); margin-top:12px;
+}
+.concept .emoji{font-size:30px; flex:0 0 38px}
+.scorebox{display:grid; grid-template-columns:repeat(3,1fr); gap:10px; margin-top:14px}
+.score{border-radius:16px; background:#f9fafb; border:1px solid var(--line); padding:12px}
+.score b{font-size:18px}.score span{display:block; color:var(--muted); font-size:12.5px; margin-top:2px}
+.timeline{margin-top:10px}
+.item{
+  display:grid; grid-template-columns:92px 1fr; gap:14px; padding:14px 0;
+  border-bottom:1px dashed var(--line);
+}
+.item:last-child{border-bottom:0}
+.time{font-weight:950; color:#172554; padding-top:2px}
+.event{display:flex; gap:12px}
+.icon{
+  width:40px; height:40px; flex:0 0 40px; border-radius:15px;
+  display:flex; align-items:center; justify-content:center; background:var(--sky); font-size:21px;
+}
+.event h4{margin:0 0 4px; font-size:16px}
+.event p{margin:0; color:#4b5563; font-size:14px}
+table{width:100%; border-collapse:separate; border-spacing:0; overflow:hidden; border:1px solid var(--line); border-radius:18px; background:#fff}
+th,td{padding:13px 14px; border-bottom:1px solid var(--line); vertical-align:top; font-size:14.5px}
+th{background:#f8fafc; font-weight:900; text-align:left}
+tr:last-child td{border-bottom:0}
+.food-card{
+  border:1px solid var(--line); border-radius:20px; padding:16px; background:#fff; position:relative;
+}
+.food-card h4{margin:0 0 6px; font-size:17px}
+.food-card p{margin:0 0 10px; color:#4b5563; font-size:14px}
+.food-meta{display:flex; gap:6px; flex-wrap:wrap; margin-top:8px}
+.food-meta span{padding:5px 8px; border-radius:999px; font-size:12.5px; font-weight:800; background:#f3f4f6}
+a.link{
+  display:inline-flex; align-items:center; gap:6px; text-decoration:none;
+  color:#fff; background:#111827; border-radius:999px; padding:7px 10px; font-size:13px; font-weight:850;
+}
+a.link.blue{background:#1d4ed8} a.link.purple{background:#6d28d9} a.link.green{background:#047857}
+.note{
+  padding:15px 17px; border-radius:18px; margin-top:14px;
+  background:#fff7ed; border:1px solid #fed7aa; color:#7c2d12;
+}
+.note.blue{background:#eff6ff; border-color:#bfdbfe; color:#1e3a8a}
+.note.green{background:#ecfdf5; border-color:#bbf7d0; color:#065f46}
+.compare-winner{
+  border:2px solid #bfdbfe;
+  background:linear-gradient(180deg,#eff6ff 0%,#ffffff 78%);
+}
+.route{display:flex; flex-wrap:wrap; gap:7px; align-items:center; margin:8px 0 0}
+.route span{background:#f3f4f6; border:1px solid #e5e7eb; border-radius:999px; padding:5px 8px; font-size:13px; font-weight:800}
+.arrow{color:#9ca3af}
+.proscons{display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-top:14px}
+.pros,.cons{border:1px solid var(--line); border-radius:18px; padding:16px; background:#f9fafb}
+.pros h4,.cons h4{margin:0 0 8px}
+ul{margin:8px 0 0 20px; padding:0} li{margin:5px 0}
+.source{font-size:12.5px; color:#667085; word-break:break-all}
+.print{font-size:13px; color:#667085; text-align:right; margin-top:12px}
+@media(max-width:900px){.g2,.g3,.scorebox,.proscons{grid-template-columns:1fr}.hero{padding:26px 22px}h1{font-size:27px}.item{grid-template-columns:78px 1fr}}
+@media print{body{background:white}.wrap{max-width:100%; padding:12mm}.card,.hero{box-shadow:none; break-inside:avoid}.hero{background:#111827!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <section class="hero">
+    <div class="kicker">2026. 6. 8.(월) ~ 6. 9.(화) · 6명 · 영주 출발 KTX 기준</div>
+    <h1>서울 1박 2일 선진지 견학형 여행<br/>2개 콘셉트 비교안</h1>
+    <p>
+      두 안의 성격을 의도적으로 분리했습니다. <b>1안은 서울 도심의 밤</b>을 즐기는 광화문·청계천형,
+      <b>2안은 이동을 최소화</b>하면서 남산 야경과 키크니 특별전을 안정적으로 보는 동대문형입니다.
+    </p>
+    <div class="chips">
+      <span class="chip">🌃 1안: 서울 도심의 밤</span>
+      <span class="chip">🗼 2안: 남산+DDP 최소이동</span>
+      <span class="chip">🎥 미디어파사드</span>
+      <span class="chip">🖼️ 키크니 특별전</span>
+      <span class="chip">🚄 서울역/청량리 KTX</span>
+    </div>
+  </section>
+  <div class="print">🖨️ A4 가로 또는 PDF 저장 권장</div>
+
+  <section class="section grid g2">
+    <div class="card compare-winner">
+      <div class="title-row">
+        <h2 class="big-title">1안 🌃 서울 도심의 밤</h2>
+        <span class="badge dark">코리아나호텔 중심</span>
+      </div>
+      <div class="concept">
+        <div class="emoji">🎥</div>
+        <div>
+          <b>광화문·청계천 미디어아트 + 야간 음식점 선택형</b>
+          <p style="margin:6px 0 0;color:#4b5563">서울역284·서울로7017 걷기 후, 광화문·청계천의 미디어파사드와 루프탑·테라스형 음식점을 묶는 도시 야간관광 콘셉트입니다.</p>
+        </div>
+      </div>
+      <div class="scorebox">
+        <div class="score"><b>★★★★★</b><span>서울 도심 야간감</span></div>
+        <div class="score"><b>★★★★★</b><span>음식점 선택지</span></div>
+        <div class="score"><b>★★★☆☆</b><span>2일차 DDP 접근</span></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="title-row">
+        <h2 class="big-title">2안 🗼 남산+키크니 최소이동</h2>
+        <span class="badge purple">써미트호텔 동대문 중심</span>
+      </div>
+      <div class="concept">
+        <div class="emoji">🚶</div>
+        <div>
+          <b>짐 이동 최소화 + 남산 야경 + DDP 전시 집중형</b>
+          <p style="margin:6px 0 0;color:#4b5563">첫날은 숙소 체크인 후 남산만 확실히 보고, 둘째 날은 도보권 DDP 키크니 특별전을 보는 안정형 일정입니다.</p>
+        </div>
+      </div>
+      <div class="scorebox">
+        <div class="score"><b>★★★★★</b><span>이동 피로도 낮음</span></div>
+        <div class="score"><b>★★★★★</b><span>DDP 접근성</span></div>
+        <div class="score"><b>★★★★☆</b><span>남산 야경 만족도</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section card">
+    <h2>🧭 두 안의 핵심 차이</h2>
+    <table>
+      <thead><tr><th>구분</th><th>1안: 서울 도심의 밤</th><th>2안: 남산+키크니 최소이동</th></tr></thead>
+      <tbody>
+        <tr><td><b>숙소</b></td><td>코리아나호텔</td><td>써미트호텔 서울 동대문</td></tr>
+        <tr><td><b>밤의 중심</b></td><td>광화문·청계천 미디어파사드, 루프탑·테라스 음식점</td><td>남산서울타워 야경, 숙소 주변 동대문 야간 산책</td></tr>
+        <tr><td><b>음식점 전략</b></td><td>광화문·청계천 근처 후보를 여러 개 두고 당일 선택 가능</td><td>숙소·남산 이동을 우선해 음식점 욕심은 줄임</td></tr>
+        <tr><td><b>2일차 전시</b></td><td>코리아나 → DDP 이동 필요</td><td>호텔 → DDP 도보권, 가장 안정적</td></tr>
+        <tr><td><b>추천 성격</b></td><td>“서울의 밤을 제대로 보는 일정”</td><td>“피로도 낮고 실패 가능성 낮은 일정”</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="section card">
+    <h2>1안 🌃 서울 도심의 밤 · 코리아나호텔 중심</h2>
+    <div class="title-row">
+      <span class="badge">🏨 숙소: 코리아나호텔</span>
+      <span class="badge orange">핵심: 광화문·청계천 야간 산책 + 음식점 선택지</span>
+    </div>
+
+    <h3>1일차 · 6. 8.(월)</h3>
+    <div class="timeline">
+      <div class="item"><div class="time">10:30</div><div class="event"><div class="icon">🚄</div><div><h4>영주 → 서울역 또는 청량리 도착</h4><p>서울역 도착이면 바로 서울역권 걷기 시작. 청량리 도착이면 서울역으로 이동 후 시작.</p></div></div></div>
+      <div class="item"><div class="time">10:50</div><div class="event"><div class="icon">🧳</div><div><h4>서울역 짐 보관</h4><p>오전 걷기와 점심은 서울역·남대문권에서 진행하므로 호텔에 먼저 가지 않는 편이 효율적.</p></div></div></div>
+      <div class="item"><div class="time">11:10</div><div class="event"><div class="icon">🏛️</div><div><h4>문화역서울284·서울역 광장</h4><p>근대역사 건축물과 광역교통거점 주변 보행 흐름 관찰.</p></div></div></div>
+      <div class="item"><div class="time">11:40</div><div class="event"><div class="icon">🚶</div><div><h4>서울로7017 걷기</h4><p>서울역 고가 보행공간을 걷고 남대문·회현 방향으로 이동.</p></div></div></div>
+      <div class="item"><div class="time">12:30</div><div class="event"><div class="icon">🍽️</div><div><h4>남대문시장 점심</h4><p>갈치조림골목, 생선구이, 칼국수 등 시장형 점심. 6명 좌석은 사전 확인 권장.</p></div></div></div>
+      <div class="item"><div class="time">14:00</div><div class="event"><div class="icon">🏨</div><div><h4>서울역 짐 회수 → 코리아나호텔 이동</h4><p>택시 약 10~15분 또는 서울역→시청역 지하철 후 도보.</p></div></div></div>
+      <div class="item"><div class="time">15:00</div><div class="event"><div class="icon">☕</div><div><h4>체크인·휴식</h4><p>저녁에 많이 걷기 때문에 중간 휴식 확보.</p></div></div></div>
+      <div class="item"><div class="time">18:30</div><div class="event"><div class="icon">🎥</div><div><h4>광화문·청계천 미디어파사드 산책</h4><p>해치마당 미디어 월, 아뜰리에 광화, 대한민국역사박물관·동아일보사 외벽, 청계천 방향 야간 산책.</p><a class="link blue" href="https://love.seoul.go.kr/articles/10492" target="_blank" rel="noopener">🔗 서울사랑 미디어파사드 기사</a></div></div></div>
+      <div class="item"><div class="time">19:40</div><div class="event"><div class="icon">🍻</div><div><h4>저녁: 아래 음식점 후보 중 선택</h4><p>프로젝디와 유사한 루프탑·테라스·맥주·야경 조건을 광화문·청계천권에서 선택.</p></div></div></div>
+      <div class="item"><div class="time">21:30</div><div class="event"><div class="icon">🌉</div><div><h4>청계천 야간 산책 후 호텔 복귀</h4><p>코리아나호텔 도보권이라 술자리 후 복귀가 쉽고 안전함.</p></div></div></div>
+    </div>
+
+    <h3>1안 음식점 후보 전체 리스트</h3>
+    <div class="grid g3">
+      <div class="food-card">
+        <h4>🍗 BBQ 빌리지 청계광장점</h4>
+        <p><b>1순위.</b> 청계천 시작점의 대형 루프탑·야외테라스형 매장. 피자·파스타·플래터·치킨·맥주 등 메뉴 폭이 넓어 6명에게 안정적.</p>
+        <div class="food-meta"><span>루프탑</span><span>청계천뷰</span><span>236석 규모</span><span>피맥/치맥</span></div>
+      </div>
+      <div class="food-card">
+        <h4>🍺 11-14번지 캐주얼펍</h4>
+        <p>청계천로 73, 청계천뷰·야경·루프탑 키워드가 강한 펍. 음식점보다 맥주·분위기 중심으로 쓰기 좋음.</p>
+        <div class="food-meta"><span>청계천</span><span>루프탑</span><span>세계맥주</span><span>2차 가능</span></div>
+      </div>
+      <div class="food-card">
+        <h4>🍻 청계천 휴</h4>
+        <p>청계천변 국산 생맥주 전문점. 루프탑보다는 청계천 야장·호프 분위기가 강하며, 2차 후보로 적합.</p>
+        <div class="food-meta"><span>청계천변</span><span>생맥주</span><span>야장감</span><span>회식 가능</span></div>
+      </div>
+      <div class="food-card">
+        <h4>🌙 광화문 달빛야장</h4>
+        <p>코리아나호텔 루프탑 기반 예약형 공간. 숙소가 코리아나일 경우 가장 편하지만, 시즌·예약 운영 여부 확인 필수.</p>
+        <div class="food-meta"><span>숙소 연계</span><span>루프탑</span><span>예약형</span><span>광화문뷰</span></div>
+      </div>
+      <div class="food-card">
+        <h4>🍕 ROOF7 / 종로 루프탑 피맥</h4>
+        <p>종로권 루프탑 피맥 감성 후보. 최신 영업정보가 약하므로 예비 후보로만 두고, 방문 전 확인 필요.</p>
+        <div class="food-meta"><span>피자+맥주</span><span>루프탑</span><span>예비후보</span><span>확인필수</span></div>
+      </div>
+      <div class="food-card">
+        <h4>🥢 남대문·무교동 대체식</h4>
+        <p>루프탑보다 식사 안정성을 우선할 경우 한식·중식·고깃집을 예약하고, 미디어파사드는 식후 산책으로 분리.</p>
+        <div class="food-meta"><span>단체 안정</span><span>예약 용이</span><span>무난함</span></div>
+      </div>
+    </div>
+
+    <div class="note blue">
+      ✅ 1안 최종 추천 조합: <b>광화문 미디어파사드 → 청계천 산책 → BBQ 빌리지 청계광장점 → 청계천 야간 산책 → 코리아나호텔 복귀</b>
+    </div>
+
+    <h3>2일차 · 6. 9.(화)</h3>
+    <div class="timeline">
+      <div class="item"><div class="time">09:30</div><div class="event"><div class="icon">🧳</div><div><h4>체크아웃·짐 보관</h4><p>코리아나호텔에 짐 보관 후 DDP 이동.</p></div></div></div>
+      <div class="item"><div class="time">10:00</div><div class="event"><div class="icon">🚇</div><div><h4>코리아나호텔 → DDP</h4><p>택시 또는 지하철로 약 20~30분 예상.</p></div></div></div>
+      <div class="item"><div class="time">10:40</div><div class="event"><div class="icon">🖼️</div><div><h4>키크니 특별전 관람</h4><p>DDP 뮤지엄 전시1관. 포토존·굿즈·전시동선까지 확인.</p><a class="link purple" href="https://cafe.naver.com/culturebloom/3204191" target="_blank" rel="noopener">🔗 키크니 특별전 참고 링크</a></div></div></div>
+      <div class="item"><div class="time">12:20</div><div class="event"><div class="icon">🥢</div><div><h4>DDP·동대문 점심</h4><p>전시 후 동대문·광장시장·장충동 중 선택.</p></div></div></div>
+      <div class="item"><div class="time">14:30</div><div class="event"><div class="icon">🚄</div><div><h4>호텔 짐 회수 → 서울역/청량리 이동</h4><p>서울역 출발이면 1안이 유리. 청량리 출발이면 시간 여유 확보.</p></div></div></div>
+    </div>
+  </section>
+
+  <section class="section card">
+    <h2>2안 🗼 이동 최소화 · 남산+키크니 특별전 집중형</h2>
+    <div class="title-row">
+      <span class="badge purple">🏨 숙소: 써미트호텔 서울 동대문</span>
+      <span class="badge green">핵심: 체크인 후 남산만 보고, 다음 날 DDP는 도보 이동</span>
+    </div>
+
+    <h3>1일차 · 6. 8.(월)</h3>
+    <div class="timeline">
+      <div class="item"><div class="time">10:30</div><div class="event"><div class="icon">🚄</div><div><h4>영주 → 서울역 또는 청량리 도착</h4><p>청량리 도착 시 동대문 숙소 접근이 비교적 자연스럽고, 서울역 도착 시 4호선으로 동대문역사문화공원 이동.</p></div></div></div>
+      <div class="item"><div class="time">11:30</div><div class="event"><div class="icon">🧳</div><div><h4>써미트호텔로 먼저 이동·짐 보관</h4><p>2안은 이동 최소화가 핵심이므로, 서울역권 걷기는 줄이고 숙소 거점부터 안정화.</p></div></div></div>
+      <div class="item"><div class="time">12:00</div><div class="event"><div class="icon">🍽️</div><div><h4>장충동·동대문 점심</h4><p>숙소 근처에서 식사. 장충동 냉면·족발, 동대문 한식 등으로 무리 없는 시작.</p></div></div></div>
+      <div class="item"><div class="time">13:20</div><div class="event"><div class="icon">☕</div><div><h4>태극당·장충단공원 또는 호텔 휴식</h4><p>50대 포함 단체 피로도를 낮추는 느슨한 오후.</p></div></div></div>
+      <div class="item"><div class="time">15:00</div><div class="event"><div class="icon">🏨</div><div><h4>체크인·휴식</h4><p>짐 정리 후 남산 야경을 위해 컨디션 확보.</p></div></div></div>
+      <div class="item"><div class="time">16:40</div><div class="event"><div class="icon">🚕</div><div><h4>남산 이동</h4><p>택시 2대 또는 동대입구·명동 방향 이동 후 케이블카 이용. 단체라면 택시 2대가 가장 편함.</p></div></div></div>
+      <div class="item"><div class="time">17:30</div><div class="event"><div class="icon">🗼</div><div><h4>남산서울타워 야경</h4><p>전망대 또는 야외 전망공간 중심. 서울 야경 체험의 핵심 코스.</p></div></div></div>
+      <div class="item"><div class="time">19:20</div><div class="event"><div class="icon">🍲</div><div><h4>숙소 인근 저녁</h4><p>남산 후 동대문·장충동으로 돌아와 식사. 프로젝디를 넣을 경우 선택형으로만 운영.</p></div></div></div>
+      <div class="item"><div class="time">21:00</div><div class="event"><div class="icon">🌆</div><div><h4>DDP 야간 산책 또는 호텔 복귀</h4><p>DDP는 다음 날 전시를 보므로 1일차에는 가볍게만.</p></div></div></div>
+    </div>
+
+    <h3>2일차 · 6. 9.(화)</h3>
+    <div class="timeline">
+      <div class="item"><div class="time">09:30</div><div class="event"><div class="icon">🧳</div><div><h4>체크아웃·짐 보관</h4><p>써미트호텔에 짐 보관 후 도보로 DDP 이동.</p></div></div></div>
+      <div class="item"><div class="time">10:00</div><div class="event"><div class="icon">🚶</div><div><h4>호텔 → DDP 도보 이동</h4><p>동대문역사문화공원·DDP권 도보 이동. 2안의 가장 큰 장점.</p></div></div></div>
+      <div class="item"><div class="time">10:20</div><div class="event"><div class="icon">🖼️</div><div><h4>키크니 특별전 관람</h4><p>오전 관람 후 DDP 디자인숍·카페까지 여유 있게 확인.</p><a class="link purple" href="https://cafe.naver.com/culturebloom/3204191" target="_blank" rel="noopener">🔗 키크니 특별전 참고 링크</a></div></div></div>
+      <div class="item"><div class="time">12:00</div><div class="event"><div class="icon">🥢</div><div><h4>동대문·장충동 점심</h4><p>숙소와 가까운 곳에서 식사해 이동 피로도 최소화.</p></div></div></div>
+      <div class="item"><div class="time">13:30</div><div class="event"><div class="icon">☕</div><div><h4>카페·가벼운 산책</h4><p>장충단공원, 동대문 디자인숍, 을지로 카페 중 선택.</p></div></div></div>
+      <div class="item"><div class="time">14:40</div><div class="event"><div class="icon">🚄</div><div><h4>호텔 짐 수령 → 서울역/청량리 이동</h4><p>서울역은 4호선 직결, 청량리는 택시 또는 지하철 환승.</p></div></div></div>
+    </div>
+
+    <div class="note green">
+      ✅ 2안 최종 추천 조합: <b>숙소 먼저 이동 → 장충동 점심·휴식 → 남산서울타워 야경 → 동대문 숙박 → 다음 날 DDP 키크니 특별전</b>
+    </div>
+  </section>
+
+  <section class="section card">
+    <h2>🚇 이동 경로·교통수단 비교</h2>
+    <table>
+      <thead><tr><th>구간</th><th>1안: 서울 도심의 밤</th><th>2안: 남산+키크니 최소이동</th><th>판단</th></tr></thead>
+      <tbody>
+        <tr><td>도착역 → 첫 목적지</td><td>서울역 도착 시 즉시 시작. 청량리 도착 시 서울역 이동 필요</td><td>청량리 도착이면 동대문 숙소 접근 유리. 서울역 도착이면 4호선 이동</td><td>서울역 도착은 1안, 청량리 도착은 2안 유리</td></tr>
+        <tr><td>첫날 짐 처리</td><td>서울역 보관 후 걷기, 오후 호텔 이동</td><td>숙소에 먼저 맡기고 시작</td><td>피로도는 2안 우세</td></tr>
+        <tr><td>1일차 야간</td><td>광화문·청계천 도보권, 음식점 선택 폭 넓음</td><td>남산 이동 후 숙소 복귀, 코스 단순</td><td>재미는 1안, 안정성은 2안</td></tr>
+        <tr><td>2일차 DDP</td><td>코리아나호텔에서 20~30분 이동</td><td>써미트호텔에서 도보권</td><td>2안 확실히 우세</td></tr>
+        <tr><td>귀가</td><td>서울역 접근 유리</td><td>청량리·서울역 모두 가능하나 서울역은 약간 더 이동</td><td>서울역 귀가는 1안, 청량리 귀가는 2안</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="section grid g2">
+    <div class="card">
+      <h2>🎯 최종 선택 기준</h2>
+      <ul>
+        <li><b>먹고 걷고 서울의 밤을 느끼는 여행</b>이 중요하면 → <b>1안</b></li>
+        <li><b>이동 피로도, 짐 처리, 전시 접근성</b>이 중요하면 → <b>2안</b></li>
+        <li>단체 6명 중 연령대와 피로도를 고려하면 실행 안정성은 2안이 높음</li>
+        <li>하지만 서울다운 야간 감성과 음식점 선택지는 1안이 훨씬 강함</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h2>📌 사전 예약·확인</h2>
+      <ul>
+        <li>🚄 영주→서울역/청량리 KTX 도착역 확정</li>
+        <li>🏨 코리아나 또는 써미트호텔 2인 1실 × 3실 가능 여부</li>
+        <li>🍗 1안 선택 시 BBQ 빌리지 청계광장점 또는 달빛야장 6명 예약</li>
+        <li>🗼 2안 선택 시 남산 이동수단: 택시 2대 또는 케이블카</li>
+        <li>🖼️ 키크니 특별전 예매 및 입장시간 확인</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section card">
+    <h2>🔎 참고 링크</h2>
+    <p class="source">• 서울사랑 미디어파사드 기사: <a href="https://love.seoul.go.kr/articles/10492" target="_blank" rel="noopener">https://love.seoul.go.kr/articles/10492</a></p>
+    <p class="source">• 키크니 특별전 참고 링크: <a href="https://cafe.naver.com/culturebloom/3204191" target="_blank" rel="noopener">https://cafe.naver.com/culturebloom/3204191</a></p>
+    <p class="source">• DDP 공식 전시정보: 키크니 특별전 2026.4.25~9.6, 10:00~20:00, 뮤지엄 전시1관</p>
+    <p class="source">• N서울타워 공식 운영정보: 평일 10:00~22:30, 주말·공휴일 10:00~23:00</p>
+    <p class="source">• BBQ 청계광장점 보도자료: 청계천변 대형 루프탑·야외테라스, 3층 236석, 피자·파스타·플래터 등 확장 메뉴</p>
+  </section>
+</div>
+</body>
+</html>
